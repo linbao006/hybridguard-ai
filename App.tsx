@@ -27,8 +27,8 @@ import {
   HybridPipelineResult,
   runHybridInferencePipeline,
   detectChromeBuiltInAI
-} from './services/hybridAiEngine';
-import { SAMPLE_PRESETS } from './data/samplePresets';
+} from './hybridAiEngine';
+import { SAMPLE_PRESETS } from './samplePresets';
 
 export default function App() {
   const [selectedPresetId, setSelectedPresetId] = useState<string>(SAMPLE_PRESETS[0].id);
